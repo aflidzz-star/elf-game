@@ -1,0 +1,214 @@
+/* The Elf Game — shared styles. */
+
+html, body {
+  height: 100%;
+  margin: 0;
+  background-image: url("../img/snowback.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  color: black;
+}
+
+a img { border: 0; }
+img { max-height: 10vh; }
+
+/* ---------------------------------------------------------- screen layout */
+
+.screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.title-bar {
+  height: 12vh;
+  display: flex;
+  align-items: center;
+}
+.title-bar .icon-box {
+  width: 10%;
+  align-self: stretch;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+.title, .title-plain {
+  flex: 1;
+  text-align: center;
+  font-size: 7vh;
+  font-weight: 900;
+  line-height: 1.1;
+}
+.title { font-style: italic; text-decoration: underline; }
+
+.subtitle {
+  text-align: center;
+  font-size: 3vh;
+  font-style: italic;
+  font-weight: bold;
+  text-decoration: underline;
+  padding: 0.5vh 0;
+}
+
+.body {
+  flex: 1;
+  font-size: 3vh;
+  text-align: center;
+  padding: 2vh 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.footer {
+  height: 12vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10%;
+}
+.footer-left, .footer-right { min-width: 10vh; }
+.footer-right { text-align: right; }
+
+/* --------------------------------------------------------- weather report */
+
+.locations {
+  display: flex;
+  flex-direction: column;
+  gap: 1vh;
+  width: 100%;
+  padding: 0;
+}
+.location-row {
+  display: flex;
+  align-items: stretch;
+  height: 22vh;
+  gap: 1vh;
+}
+.loc-photo {
+  width: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+.loc-photo img { max-height: 12vh; }
+.loc-woods    { background-image: url("../img/woods.jpg"); }
+.loc-forest   { background-image: url("../img/forest.jpg"); }
+.loc-mountain { background-image: url("../img/mountain.jpg"); }
+
+.loc-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  font-size: 2.4vh;
+  padding: 0 1.5vh;
+}
+
+.dice-grid {
+  width: 20%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  border: 1px solid black;
+  background: rgba(255, 255, 255, 0.6);
+}
+.dice-grid.blocked {
+  background-image: url("../img/cross.png");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+.die {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.die img { max-height: 9vh; }
+
+/* --------------------------------------------------------------- lottery */
+
+.lotto-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 2vh;
+  text-align: left;
+  font-size: 2.4vh;
+}
+.lotto-rules { flex: 3; }
+.lotto-payouts { flex: 1; text-align: center; }
+.lotto-draw-name {
+  text-align: center;
+  font-size: 5vh;
+  font-weight: 900;
+  font-style: italic;
+  text-decoration: underline;
+  padding: 1.5vh 0;
+}
+.lotto-row {
+  display: flex;
+  gap: 1vh;
+}
+.lotto-cell {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.lotto-label { font-size: 2.2vh; }
+.lotto-num {
+  font-size: 8vh;
+  font-weight: 900;
+  min-height: 10vh;
+}
+
+/* ---------------------------------------------------------- simple pages */
+
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 4vh 10%;
+  text-align: center;
+  font-size: 3vh;
+}
+.page h1 {
+  font-size: 7vh;
+  font-style: italic;
+  text-decoration: underline;
+  margin: 2vh 0;
+}
+.page h2 {
+  font-size: 4vh;
+  font-style: italic;
+  text-decoration: underline;
+  text-align: left;
+}
+.page .content {
+  text-align: left;
+  max-width: 70ch;
+  margin: 0 auto;
+}
+.page img.inline { max-height: 30vh; display: block; margin: 1.5vh auto; }
+
+.prices {
+  margin: 2vh auto;
+  border-collapse: collapse;
+  width: 60%;
+  background-color: lightgrey;
+  font-size: 3vh;
+}
+.prices th, .prices td { border: 1px solid #ddd; padding: 0.5vh 1vh; text-align: left; }
+.prices th { color: white; background-color: black; }
+.prices tr:nth-child(even) { background-color: white; }
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 3vh;
+}
+.nav .spacer { flex: 1; }

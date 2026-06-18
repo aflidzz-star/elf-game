@@ -1,47 +1,36 @@
 <!DOCTYPE html>
-
-<html>
-
-    <head>
-        <title>The Elf Game</title>
-        <link rel="stylesheet" type="text/css" href="elf.css">
-    </head>
-
-    <body>
-        <table>
-            <tr style="height: 10vh; overflow:hidden;", class = "t1">
-                <td style = "width:10%"></td>
-                <td style = "width:80%">The Elf Game</td>
-                <td style = "width:10%"></td>
-            </tr>
-            <tr style="height: 75vh; overflow:hidden;", class = "t3">
-                <td style = "width:10%"></td>
-                <td style = "width:80%">Welcome to The Elf Game.<br>
-                                        You have a team of elves that must go out and collect christmas trees to sell.<br>
-                                        Make as much money as you can whilst dealing with the flu, yeties and many other events.<br>
-                                        You can download a score sheet and access more help below.<br>
-                                        Click the green arrow to start.
-                </td>
-                <td style = "width:10%"></td>
-            </tr>
-            <tr style="height: 11vh; overflow:hidden;", class = "t3">
-                <td style = "width:10%; text-align:right;">
-                    <a href="elfrules.html">
-                        <img src="help.gif" alt="Next">
-                    </a>
-                </td>
-                <td style = "width:80%; text-align:center;">
-                    <a href="ElfGame.pdf">
-                        <img src="down.gif" alt="Next">
-                    </a>
-                </td>
-                <td style = "width:10%">
-                    <a href="elfstart.php">
-                        <img src="next.gif" alt="Next">
-                    </a>
-                </td>
-            </tr>
-        </table>
-    </body>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Elf Game</title>
+    <link rel="icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="css/elf.css">
+  </head>
+  <body>
+    <div class="screen">
+      <div class="title-bar">
+        <div class="icon-box"></div>
+        <div class="title">The Elf Game</div>
+        <div class="icon-box"></div>
+      </div>
+      <div class="body">
+        Welcome to The Elf Game.<br>
+        You have a team of elves that must go out and collect Christmas trees to sell.<br>
+        Make as much money as you can while dealing with the flu, yetis and many other events.<br>
+        You can download a score sheet and read the full rules below.<br>
+        Click the green arrow to start.
+      </div>
+      <div class="footer">
+        <div class="footer-left">
+          <a href="rules.html"><img src="img/help.gif" alt="Rules"></a>
+        </div>
+        <div class="footer-right">
+          <a href="ElfGame.pdf"><img src="img/down.gif" alt="Download score sheet"></a>
+          &nbsp;
+          <a href="game.html?new"><img src="img/next.gif" alt="Start"></a>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
-
