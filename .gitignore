@@ -1,0 +1,16 @@
+# OS / editor cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*~
+*.swp
+*.tmp
+*.bak
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

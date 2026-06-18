@@ -1,0 +1,190 @@
+html, body {
+    height: 100vh;
+    background-image: url("snowback.jpg");
+    margin: 0px !important
+}
+table {
+    width:100%;
+    height:100vh;
+}
+table, tr, td{
+    table-layout:fixed;
+    border-collapse: collapse;
+    border: 0px solid black;
+}
+td {
+    overflow: hidden;
+}
+img {
+    height: 10vh;
+}
+.t1{
+    color: black;
+    text-align: center;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    font-size: 7vh;
+    font-style: italic;
+    text-decoration: underline;
+    font-weight: 900;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+.t1n{
+    color: black;
+    text-align: center;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    font-size: 7vh;
+    font-weight: 900;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+.t2{
+    color: black;
+    text-align: left;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    font-size: 3vh;
+    font-style: italic;
+    text-decoration: underline;
+    font-weight: bold;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+.t3{
+    color: black;
+    text-align: left;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    font-size: 3vh;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+#lottoinfo {
+    color: black;
+    text-align: center;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    border-collapse: collapse;
+    width: 100%;
+    height: 40%;
+	margin-top: 0px;
+	margin-bottom: 0px;
+    padding: 0px;
+    border-style: hidden;
+}
+#lotto {
+    color: black;
+    text-align: center;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    border-collapse: collapse;
+    width: 100%;
+    height: 40%;
+	margin-top: 0px;
+	margin-bottom: 0px;
+    padding: 0px;
+    border-style: hidden;
+}
+#dice {
+    color: black;
+    text-align: center;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    border-collapse: collapse;
+    width: 100%;
+    height: 100%;
+	margin-top: 0px;
+	margin-bottom: 0px;
+    border: 1px solid black;
+}
+#prices {
+    color: black;
+    background-color: lightgrey;
+    text-align: left;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    font-size: 3vh;
+    border-collapse: collapse;
+    width: 80%;
+    height: 80%;
+	margin-top: 0px;
+	margin-bottom: 0px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#prices td, #prices th {
+    border: 1px solid #ddd;
+}
+
+#prices tr:nth-child(even){background-color: white;}
+
+#prices th {
+    color: white;
+    background-color: black;
+    text-align: left;
+}
+#woods {
+    background: url(woods.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#forest {
+    background: url(forest.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#mountain {
+    background: url(mountain.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#discoball {
+    background: url(discoball.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#tax {
+    background: url(tax.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#bills {
+    background: url(bills.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#tired {
+    background: url(tired.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#strike {
+    background: url(strike.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#dayoff {
+    background: url(dayoff.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#hire {
+    background: url(elves2.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#lottop {
+    background: url(lotton.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#diceb {
+    color: black;
+    text-align: center;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    border-collapse: collapse;
+    width: 100%;
+    height: 100%;
+	margin-top: 0px;
+	margin-bottom: 0px;
+    border: 1px solid black;
+    background: url(cross.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
